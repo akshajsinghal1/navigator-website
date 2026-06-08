@@ -1,4 +1,3 @@
-import AboutSectionOne from "@/components/About/AboutSectionOne";
 import Blog from "@/components/Blog";
 import ScrollUp from "@/components/Common/ScrollUp";
 import Contact from "@/components/Contact";
@@ -25,7 +24,6 @@ export default function Home() {
       <Features />
       <Testimonials />
       <Pricing />
-      <AboutSectionOne />
       <Outcome />
       <Blog />
       <Contact />

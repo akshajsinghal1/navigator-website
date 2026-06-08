@@ -1,57 +1,89 @@
+import AnimateOnScroll from "@/components/Common/AnimateOnScroll";
+
+const problems = [
+  {
+    icon: (
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+        <rect x="3" y="3" width="7" height="7" rx="1" />
+        <rect x="14" y="3" width="7" height="7" rx="1" />
+        <rect x="3" y="14" width="7" height="7" rx="1" />
+        <rect x="14" y="14" width="7" height="7" rx="1" />
+      </svg>
+    ),
+    headline: "14 dashboards. Zero direction.",
+    body: "Executives see everything and understand nothing actionable.",
+  },
+  {
+    icon: (
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M12 8v4l3 3" />
+      </svg>
+    ),
+    headline: "Insight arrives too late.",
+    body: "By the time the right report reaches the meeting, the decision is already made.",
+  },
+  {
+    icon: (
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+        <circle cx="9" cy="7" r="4" />
+        <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />
+      </svg>
+    ),
+    headline: "No clear owner. No clear action.",
+    body: "When a metric turns red, nobody knows who responds or how urgently.",
+  },
+];
+
 const Features = () => {
   return (
-    <>
-      <section id="problem" className="py-16 md:py-20 lg:py-28 bg-gray-light dark:bg-bg-color-dark">
-        <div className="container">
-          <div className="mx-auto max-w-[800px] text-center mb-16">
-            <h2 className="mb-4 text-3xl font-bold text-black dark:text-white sm:text-4xl">
-              Most organizations are not lacking data.
-            </h2>
-            <p className="mt-2 text-xl font-semibold text-black dark:text-white">
-              Critical decisions are rarely driven by dashboards.
-            </p>
-            <p className="mt-3 text-base text-body-color dark:text-body-color-dark sm:text-lg">
-              They're driven by urgency, intuition, and the loudest voice in the room. The dashboard arrives later — as validation, not direction.
-            </p>
-          </div>
+    <section id="problem" className="py-16 md:py-20 lg:py-28">
+      <div className="container">
 
-          <div className="mx-auto max-w-[720px]">
-            <p className="mb-6 text-center text-lg font-medium text-body-color dark:text-body-color-dark">
-              A dashboard answers one question. Leaders need four.
-            </p>
-            <div className="overflow-hidden rounded-xl border border-stroke dark:border-strokedark">
-              <div className="grid grid-cols-2">
-                <div className="border-b border-r border-stroke bg-primary/5 px-6 py-4 dark:border-strokedark">
-                  <p className="text-sm font-semibold uppercase tracking-wide text-body-color dark:text-body-color-dark">A dashboard tells you</p>
+        {/* Section header */}
+        <AnimateOnScroll className="mx-auto mb-14 max-w-[660px] text-center">
+          <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-primary">
+            The Problem
+          </p>
+          <h2 className="text-3xl font-bold tracking-tight text-black dark:text-white sm:text-4xl">
+            Leaders have dashboards.
+            <br />
+            They don&apos;t have direction.
+          </h2>
+        </AnimateOnScroll>
+
+        {/* 3-column pain points */}
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+          {problems.map((p, i) => (
+            <AnimateOnScroll key={i} delay={(i as 0 | 1 | 2)}>
+              <div className="h-full rounded-xl border border-stroke bg-white p-7 shadow-one dark:border-strokedark dark:bg-gray-dark">
+                <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                  {p.icon}
                 </div>
-                <div className="border-b border-stroke bg-primary/10 px-6 py-4 dark:border-strokedark">
-                  <p className="text-sm font-semibold uppercase tracking-wide text-primary">A leader needs to know</p>
-                </div>
-                {[
-                  ["What is happening?", "What should happen next?"],
-                  ["", "How urgent is this?"],
-                  ["", "Who owns the response?"],
-                  ["", "What is the likely business impact?"],
-                ].map(([left, right], i) => (
-                  <div key={i} className="contents">
-                    <div className={`border-r border-stroke px-6 py-4 dark:border-strokedark ${i < 3 ? "border-b" : ""}`}>
-                      {left && <p className="text-base text-black dark:text-white">{left}</p>}
-                    </div>
-                    <div className={`border-stroke px-6 py-4 dark:border-strokedark ${i < 3 ? "border-b" : ""}`}>
-                      <p className="text-base text-black dark:text-white">{right}</p>
-                    </div>
-                  </div>
-                ))}
+                <h3 className="mb-2 text-lg font-bold text-black dark:text-white">
+                  {p.headline}
+                </h3>
+                <p className="text-sm leading-relaxed text-body-color dark:text-body-color-dark">
+                  {p.body}
+                </p>
               </div>
-            </div>
-            <p className="mt-8 text-center text-base text-body-color dark:text-body-color-dark">
-              That gap — between visibility and action — is where most data strategies quietly lose momentum.{" "}
-              <span className="font-semibold text-black dark:text-white">The bottleneck was never data. It's decision velocity.</span>
-            </p>
-          </div>
+            </AnimateOnScroll>
+          ))}
         </div>
-      </section>
-    </>
+
+        {/* Bottom kicker */}
+        <AnimateOnScroll className="mt-10 text-center">
+          <p className="text-sm font-medium text-body-color dark:text-body-color-dark">
+            The bottleneck was never data.{" "}
+            <span className="font-bold text-black dark:text-white">
+              It&apos;s decision velocity.
+            </span>
+          </p>
+        </AnimateOnScroll>
+
+      </div>
+    </section>
   );
 };
 

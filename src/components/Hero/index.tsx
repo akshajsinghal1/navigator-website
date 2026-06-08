@@ -10,38 +10,66 @@ const Hero = () => {
         <div className="container">
           <div className="-mx-4 flex flex-wrap">
             <div className="w-full px-4">
-              <div className="mx-auto max-w-[860px] text-center">
-                <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-primary">
+              <div className="mx-auto max-w-[820px] text-center">
+                {/* Label */}
+                <p className="hero-animate hero-delay-1 mb-4 text-sm font-semibold uppercase tracking-widest text-primary">
                   Daily Executive Briefing · Powered by Your Tableau Data
                 </p>
-                <h1 className="mb-5 text-3xl font-bold leading-tight text-black dark:text-white sm:text-4xl sm:leading-tight md:text-5xl md:leading-tight">
-                  Stop Drowning in Dashboards.
+
+                {/* Headline */}
+                <h1 className="hero-animate hero-delay-2 mb-5 text-4xl font-bold leading-[1.1] tracking-tight text-black dark:text-white sm:text-5xl md:text-6xl">
+                  Stop drowning
+                  <br />
+                  in dashboards.
                 </h1>
-                <p className="mb-5 text-xl font-semibold text-black dark:text-white sm:text-2xl">
-                  Every morning, know exactly what changed, why it matters, and what to do next.
+
+                {/* Subheadline — one crisp sentence */}
+                <p className="hero-animate hero-delay-3 mb-10 text-lg font-medium text-body-color dark:text-body-color-dark sm:text-xl">
+                  Every morning, every executive gets one briefing:{" "}
+                  <span className="text-black dark:text-white">
+                    what changed, why it matters, what to do.
+                  </span>
                 </p>
-                <p className="mb-12 text-base leading-relaxed text-body-color dark:text-body-color-dark sm:text-lg">
-                  Navigator connects to your existing Tableau environment and automatically delivers
-                  a personalized executive briefing to every leader — before they open a single dashboard.
-                </p>
-                <div className="flex flex-col items-center justify-center space-y-4 sm:flex-row sm:space-x-4 sm:space-y-0">
+
+                {/* CTAs */}
+                <div className="hero-animate hero-delay-4 flex flex-col items-center justify-center gap-4 sm:flex-row">
                   <Link
                     href="/#contact"
-                    className="rounded-xs bg-primary px-8 py-4 text-base font-semibold text-white duration-300 ease-in-out hover:bg-primary/80"
+                    className="rounded-xs bg-primary px-9 py-4 text-base font-semibold text-white shadow-btn duration-300 ease-in-out hover:bg-primary/85 hover:shadow-btn-hover"
                   >
                     Request a Demo
                   </Link>
                   <Link
                     href="/#briefing-preview"
-                    className="inline-block rounded-xs bg-black px-8 py-4 text-base font-semibold text-white duration-300 ease-in-out hover:bg-black/90 dark:bg-white/10 dark:text-white dark:hover:bg-white/5"
+                    className="inline-flex items-center gap-2 rounded-xs border border-stroke bg-white px-9 py-4 text-base font-semibold text-black duration-300 ease-in-out hover:border-primary hover:text-primary dark:border-strokedark dark:bg-white/5 dark:text-white dark:hover:border-primary dark:hover:text-primary"
                   >
-                    See a Sample Briefing →
+                    See a Sample Briefing
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" className="shrink-0">
+                      <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+                    </svg>
                   </Link>
                 </div>
-                <div className="mt-10 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-body-color dark:text-body-color-dark">
-                  <span>✓ Works with your existing Tableau</span>
-                  <span>✓ Zero rebuilding required</span>
-                  <span>✓ Enterprise-ready security</span>
+
+                {/* Trust badges */}
+                <div className="hero-animate hero-delay-5 mt-10 flex flex-wrap items-center justify-center gap-x-7 gap-y-2 text-sm text-body-color dark:text-body-color-dark">
+                  <span className="flex items-center gap-1.5">
+                    <svg width="14" height="14" viewBox="0 0 16 13" className="fill-primary shrink-0">
+                      <path d="M5.8535 12.6631C5.65824 12.8584 5.34166 12.8584 5.1464 12.6631L0.678505 8.1952C0.483242 7.99994 0.483242 7.68336 0.678505 7.4881L2.32921 5.83739C2.52467 5.64193 2.84166 5.64216 3.03684 5.83791L5.14622 7.95354C5.34147 8.14936 5.65859 8.14952 5.85403 7.95388L13.3797 0.420561C13.575 0.22513 13.8917 0.225051 14.087 0.420383L15.7381 2.07143C15.9333 2.26669 15.9333 2.58327 15.7381 2.77854L5.8535 12.6631Z" />
+                    </svg>
+                    Works with existing Tableau
+                  </span>
+                  <span className="flex items-center gap-1.5">
+                    <svg width="14" height="14" viewBox="0 0 16 13" className="fill-primary shrink-0">
+                      <path d="M5.8535 12.6631C5.65824 12.8584 5.34166 12.8584 5.1464 12.6631L0.678505 8.1952C0.483242 7.99994 0.483242 7.68336 0.678505 7.4881L2.32921 5.83739C2.52467 5.64193 2.84166 5.64216 3.03684 5.83791L5.14622 7.95354C5.34147 8.14936 5.65859 8.14952 5.85403 7.95388L13.3797 0.420561C13.575 0.22513 13.8917 0.225051 14.087 0.420383L15.7381 2.07143C15.9333 2.26669 15.9333 2.58327 15.7381 2.77854L5.8535 12.6631Z" />
+                    </svg>
+                    Zero rebuilding required
+                  </span>
+                  <span className="flex items-center gap-1.5">
+                    <svg width="14" height="14" viewBox="0 0 16 13" className="fill-primary shrink-0">
+                      <path d="M5.8535 12.6631C5.65824 12.8584 5.34166 12.8584 5.1464 12.6631L0.678505 8.1952C0.483242 7.99994 0.483242 7.68336 0.678505 7.4881L2.32921 5.83739C2.52467 5.64193 2.84166 5.64216 3.03684 5.83791L5.14622 7.95354C5.34147 8.14936 5.65859 8.14952 5.85403 7.95388L13.3797 0.420561C13.575 0.22513 13.8917 0.225051 14.087 0.420383L15.7381 2.07143C15.9333 2.26669 15.9333 2.58327 15.7381 2.77854L5.8535 12.6631Z" />
+                    </svg>
+                    Enterprise-ready security
+                  </span>
                 </div>
               </div>
             </div>

@@ -1,23 +1,45 @@
+import AnimateOnScroll from "@/components/Common/AnimateOnScroll";
+
 const capabilities = [
   {
+    icon: (
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2"/>
+        <rect x="9" y="3" width="6" height="4" rx="1"/>
+        <path d="M9 12h6M9 16h4"/>
+      </svg>
+    ),
     title: "Daily Executive Briefing",
-    description:
-      "Every morning, every leader receives a plain-language brief: what changed, why it matters, what to do. Regenerated automatically. No dashboard required.",
+    body: "Every morning: what changed, why it matters, what to do — delivered automatically.",
   },
   {
+    icon: (
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
+        <circle cx="9" cy="7" r="4"/>
+        <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/>
+      </svg>
+    ),
     title: "Role-Aware Intelligence",
-    description:
-      "One platform, multiple perspectives. Executives get the headline. Managers get the lever to pull. Analysts get the full depth.",
+    body: "Executives get headlines. Managers get levers. Analysts get depth. One platform, three perspectives.",
   },
   {
-    title: "Faster, Better-Aligned Decisions",
-    description:
-      "Everyone works from the same narrative, not competing chart interpretations. Shorter distance between insight and action — every time.",
+    icon: (
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+        <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+      </svg>
+    ),
+    title: "Faster, Aligned Decisions",
+    body: "Everyone works from the same narrative — no competing interpretations, no stale reports.",
   },
   {
+    icon: (
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
+      </svg>
+    ),
     title: "Always Current, Zero Maintenance",
-    description:
-      "Navigator monitors your data continuously. When things change, the intelligence refreshes automatically. The decision layer never goes stale.",
+    body: "Navigator monitors your data continuously. When things change, the intelligence refreshes automatically.",
   },
 ];
 
@@ -25,39 +47,38 @@ const Pricing = () => {
   return (
     <section id="capabilities" className="relative z-10 py-16 md:py-20 lg:py-28">
       <div className="container">
-        <div className="mx-auto max-w-[760px] text-center mb-14">
-          <h2 className="mb-4 text-3xl font-bold text-black dark:text-white sm:text-4xl">
-            Built for how decisions actually get made.
-          </h2>
-          <p className="text-base text-body-color dark:text-body-color-dark sm:text-lg">
-            Every capability in Navigator exists to close the distance between insight and action.
-          </p>
-        </div>
 
-        <div className="grid grid-cols-1 gap-x-8 gap-y-6 md:grid-cols-2 lg:grid-cols-2">
+        <AnimateOnScroll className="mx-auto mb-14 max-w-[600px] text-center">
+          <p className="mb-3 text-sm font-semibold uppercase tracking-widest text-primary">
+            Capabilities
+          </p>
+          <h2 className="text-3xl font-bold tracking-tight text-black dark:text-white sm:text-4xl">
+            Built for how decisions
+            <br />
+            actually get made.
+          </h2>
+        </AnimateOnScroll>
+
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
           {capabilities.map((cap, i) => (
-            <div
-              key={i}
-              className="flex gap-5 rounded-xl border border-stroke bg-white p-6 shadow-sm dark:border-strokedark dark:bg-gray-dark"
-            >
-              <div className="mt-1 flex-shrink-0">
-                <span className="flex h-8 w-8 items-center justify-center rounded-full bg-primary/10 text-primary">
-                  <svg width="16" height="16" viewBox="0 0 16 13" className="fill-current">
-                    <path d="M5.8535 12.6631C5.65824 12.8584 5.34166 12.8584 5.1464 12.6631L0.678505 8.1952C0.483242 7.99994 0.483242 7.68336 0.678505 7.4881L2.32921 5.83739C2.52467 5.64193 2.84166 5.64216 3.03684 5.83791L5.14622 7.95354C5.34147 8.14936 5.65859 8.14952 5.85403 7.95388L13.3797 0.420561C13.575 0.22513 13.8917 0.225051 14.087 0.420383L15.7381 2.07143C15.9333 2.26669 15.9333 2.58327 15.7381 2.77854L5.8535 12.6631Z" />
-                  </svg>
-                </span>
+            <AnimateOnScroll key={i} delay={((i % 2) as 0 | 1)}>
+              <div className="flex h-full gap-5 rounded-xl border border-stroke bg-white p-6 shadow-one dark:border-strokedark dark:bg-gray-dark">
+                <div className="mt-0.5 flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                  {cap.icon}
+                </div>
+                <div>
+                  <h3 className="mb-1.5 text-base font-bold text-black dark:text-white">
+                    {cap.title}
+                  </h3>
+                  <p className="text-sm leading-relaxed text-body-color dark:text-body-color-dark">
+                    {cap.body}
+                  </p>
+                </div>
               </div>
-              <div>
-                <h3 className="mb-2 text-lg font-bold text-black dark:text-white">
-                  {cap.title}
-                </h3>
-                <p className="text-base leading-relaxed text-body-color dark:text-body-color-dark">
-                  {cap.description}
-                </p>
-              </div>
-            </div>
+            </AnimateOnScroll>
           ))}
         </div>
+
       </div>
     </section>
   );
