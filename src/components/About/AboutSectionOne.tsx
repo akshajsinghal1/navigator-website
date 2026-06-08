@@ -3,25 +3,25 @@ const steps = [
     number: "01",
     title: "Connect",
     description:
-      "Securely connect Navigator to your Tableau environment. It uses your existing views as the source of truth — no data migration, no warehouse changes, no re-modeling.",
+      "Point Navigator at your Tableau environment. No migration, no rebuilding — your existing investment becomes the foundation.",
   },
   {
     number: "02",
     title: "Understand",
     description:
-      "Navigator's AI reads your entire workbook: every view, field, calculation, and dimension. It maps your data to real business domains and identifies the decisions that data should be driving.",
+      "Navigator maps your data to real business decisions — not field names. It identifies what matters to each leader and why.",
   },
   {
     number: "03",
     title: "Design",
     description:
-      "It builds a complete, multi-persona intelligence platform — KPIs phrased as business questions, the right chart for every story, predictive metrics with confidence ranges, and dashboards tailored to executive, manager, and analyst roles.",
+      "Role-aware dashboards and KPIs are built automatically — framed as the questions executives, managers, and analysts actually ask.",
   },
   {
     number: "04",
     title: "Deliver & Refresh",
     description:
-      "Navigator continuously monitors your data. When something changes, it regenerates the narrative — the daily brief — automatically. Leaders open Navigator and see what changed, why it matters, and what needs attention. Every time.",
+      "Every morning, every leader receives a briefing: what changed, why it matters, what to do. Regenerated automatically as your data moves.",
   },
 ];
 

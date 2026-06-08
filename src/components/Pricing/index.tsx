@@ -1,43 +1,23 @@
 const capabilities = [
   {
-    title: "Intelligent KPI Design",
+    title: "Daily Executive Briefing",
     description:
-      "Navigator constructs metrics framed as the questions leaders ask — not raw field names. Ratios, rates, risk signals, and forecasts derived from your existing data.",
+      "Every morning, every leader receives a plain-language brief: what changed, why it matters, what to do. Regenerated automatically. No dashboard required.",
   },
   {
-    title: "Role-Aware Dashboards",
+    title: "Role-Aware Intelligence",
     description:
-      "One platform, multiple perspectives. Executives get the headline. Managers get the operational levers. Analysts get the full depth.",
+      "One platform, multiple perspectives. Executives get the headline. Managers get the lever to pull. Analysts get the full depth.",
   },
   {
-    title: "Predictive Intelligence",
+    title: "Faster, Better-Aligned Decisions",
     description:
-      "Where your data supports it, Navigator surfaces forecasts with confidence ranges — so leaders see not just where things are, but where they're heading and how certain that is.",
+      "Everyone works from the same narrative, not competing chart interpretations. Shorter distance between insight and action — every time.",
   },
   {
-    title: "The Continuous Brief",
+    title: "Always Current, Zero Maintenance",
     description:
-      "Context, trend, and recommended focus delivered alongside every metric. Regenerated automatically as your data moves. Insight before action, not after.",
-  },
-  {
-    title: "The Right Visualization, Automatically",
-    description:
-      "Navigator selects from a full library of chart types — choosing the one that tells each story most clearly, instead of defaulting to bars and lines.",
-  },
-  {
-    title: "Always Current",
-    description:
-      "Navigator monitors your data continuously. When values change, the intelligence refreshes. When your underlying reports change, it adapts. The decision layer never goes stale.",
-  },
-  {
-    title: "Works With What You Have",
-    description:
-      "No rip-and-replace. Navigator sits on top of your existing Tableau investment and makes it dramatically more valuable.",
-  },
-  {
-    title: "Self-Verifying Intelligence",
-    description:
-      "Navigator reviews its own output, checks for gaps, and surfaces metrics your dashboards were missing — the way a good analyst double-checks their work.",
+      "Navigator monitors your data continuously. When things change, the intelligence refreshes automatically. The decision layer never goes stale.",
   },
 ];
 

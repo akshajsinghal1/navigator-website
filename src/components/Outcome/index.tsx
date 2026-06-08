@@ -21,6 +21,8 @@ const outcomes = [
   },
 ];
 
+import Link from "next/link";
+
 const Outcome = () => {
   return (
     <section className="py-16 md:py-20 lg:py-28 bg-gray-light dark:bg-bg-color-dark">
@@ -47,12 +49,20 @@ const Outcome = () => {
           ))}
         </div>
 
-        <p className="mx-auto mt-12 max-w-[680px] text-center text-base text-body-color dark:text-body-color-dark">
-          The organizations that win in the next decade won't have the best dashboards.{" "}
-          <span className="font-semibold text-black dark:text-white">
-            They'll have the shortest distance between insight and action. Navigator closes that distance.
-          </span>
-        </p>
+        <div className="mt-12 text-center">
+          <p className="mx-auto mb-8 max-w-[600px] text-base text-body-color dark:text-body-color-dark">
+            The organizations that win won&apos;t have the best dashboards.{" "}
+            <span className="font-semibold text-black dark:text-white">
+              They&apos;ll have the shortest distance between insight and action.
+            </span>
+          </p>
+          <Link
+            href="/#contact"
+            className="inline-block rounded-xs bg-primary px-10 py-4 text-base font-semibold text-white duration-300 ease-in-out hover:bg-primary/80"
+          >
+            Request a Demo
+          </Link>
+        </div>
       </div>
     </section>
   );

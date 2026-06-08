@@ -7,7 +7,7 @@ const personas = [
       </svg>
     ),
     description:
-      "Stop waiting for someone to interpret the dashboard. Open Navigator and see the state of the business in plain language — what's healthy, what's at risk, and what needs a decision today.",
+      "Open Navigator and see the state of the business in plain language — what's healthy, what's at risk, and what needs a decision today. No interpreter required.",
   },
   {
     role: "For the Operational Leader",

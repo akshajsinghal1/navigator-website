@@ -12,16 +12,17 @@ const Hero = () => {
             <div className="w-full px-4">
               <div className="mx-auto max-w-[860px] text-center">
                 <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-primary">
-                  Embedded Decision Intelligence
+                  Daily Executive Briefing · Powered by Your Tableau Data
                 </p>
                 <h1 className="mb-5 text-3xl font-bold leading-tight text-black dark:text-white sm:text-4xl sm:leading-tight md:text-5xl md:leading-tight">
-                  From Dashboards to Decisions.
+                  Stop Drowning in Dashboards.
                 </h1>
-                <p className="mb-6 text-base leading-relaxed text-body-color dark:text-body-color-dark sm:text-lg md:text-xl">
-                  Navigator turns your existing BI into an intelligence layer that tells leaders what's happening, what it means, and what to do next — before the decision is already made in the room.
+                <p className="mb-5 text-xl font-semibold text-black dark:text-white sm:text-2xl">
+                  Every morning, know exactly what changed, why it matters, and what to do next.
                 </p>
                 <p className="mb-12 text-base leading-relaxed text-body-color dark:text-body-color-dark sm:text-lg">
-                  Connect your Tableau environment. Navigator reads it, understands it, and builds a living, role-aware decision surface for every leader in your organization. No rebuilding. No migration. No new dashboards to maintain.
+                  Navigator connects to your existing Tableau environment and automatically delivers
+                  a personalized executive briefing to every leader — before they open a single dashboard.
                 </p>
                 <div className="flex flex-col items-center justify-center space-y-4 sm:flex-row sm:space-x-4 sm:space-y-0">
                   <Link
@@ -31,15 +32,15 @@ const Hero = () => {
                     Request a Demo
                   </Link>
                   <Link
-                    href="/#how-it-works"
+                    href="/#briefing-preview"
                     className="inline-block rounded-xs bg-black px-8 py-4 text-base font-semibold text-white duration-300 ease-in-out hover:bg-black/90 dark:bg-white/10 dark:text-white dark:hover:bg-white/5"
                   >
-                    See How It Works →
+                    See a Sample Briefing →
                   </Link>
                 </div>
                 <div className="mt-10 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-body-color dark:text-body-color-dark">
-                  <span>✓ Built on your existing data investment</span>
-                  <span>✓ Works with Tableau</span>
+                  <span>✓ Works with your existing Tableau</span>
+                  <span>✓ Zero rebuilding required</span>
                   <span>✓ Enterprise-ready security</span>
                 </div>
               </div>

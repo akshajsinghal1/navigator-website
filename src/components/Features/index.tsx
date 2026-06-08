@@ -7,14 +7,11 @@ const Features = () => {
             <h2 className="mb-4 text-3xl font-bold text-black dark:text-white sm:text-4xl">
               Most organizations are not lacking data.
             </h2>
-            <p className="text-lg text-body-color dark:text-body-color-dark">
-              They are drowning in visibility. Dashboards everywhere. Metrics updated in real time. And yet, inside leadership meetings, an uncomfortable pattern still exists:
-            </p>
-            <p className="mt-4 text-xl font-semibold text-black dark:text-white">
+            <p className="mt-2 text-xl font-semibold text-black dark:text-white">
               Critical decisions are rarely driven by dashboards.
             </p>
-            <p className="mt-2 text-base text-body-color dark:text-body-color-dark">
-              They are driven by urgency, experience, internal alignment, executive intuition — and the loudest interpretation in the room. The dashboard enters the conversation later. As validation, not direction.
+            <p className="mt-3 text-base text-body-color dark:text-body-color-dark sm:text-lg">
+              They're driven by urgency, intuition, and the loudest voice in the room. The dashboard arrives later — as validation, not direction.
             </p>
           </div>
 

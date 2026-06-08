@@ -18,12 +18,6 @@ const Contact = () => {
             >
               Request a Demo
             </Link>
-            <Link
-              href="mailto:hello@zclap.com"
-              className="inline-block rounded-xs border border-stroke bg-white px-10 py-4 text-base font-semibold text-black duration-300 ease-in-out hover:border-primary hover:text-primary dark:border-strokedark dark:bg-gray-dark dark:text-white dark:hover:border-primary dark:hover:text-primary"
-            >
-              Talk to Our Team →
-            </Link>
           </div>
         </div>
       </div>
