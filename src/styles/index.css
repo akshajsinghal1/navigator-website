@@ -222,6 +222,52 @@ layer(base);
   animation: nav-pulse 2s ease-in-out infinite;
 }
 
+/* ── Product mockup 3D presentation ─────────────────────── */
+.mockup-3d {
+  transform: perspective(1200px) rotateY(-5deg) rotateX(2deg);
+  transition:
+    transform 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform;
+}
+
+@media (hover: hover) {
+  .mockup-3d:hover {
+    transform: perspective(1200px) rotateY(-1.5deg) rotateX(0.5deg);
+  }
+}
+
+/* Disable 3D tilt on mobile — stacked layout */
+@media (max-width: 991px) {
+  .mockup-3d {
+    transform: none !important;
+  }
+}
+
+.mockup-shadow {
+  box-shadow:
+    0 0 0 1px rgba(0, 0, 0, 0.05),
+    0 4px 8px  rgba(0, 0, 0, 0.04),
+    0 12px 40px rgba(0, 0, 0, 0.10),
+    0 24px 64px rgba(0, 0, 0, 0.06),
+    0 4px 20px  rgba(240, 106, 49, 0.09);
+}
+
+/* ── Hero product chart (CSS draw — runs on page load) ───── */
+@keyframes nav-hero-chart-draw {
+  from { stroke-dashoffset: 430; }
+  to   { stroke-dashoffset: 0; }
+}
+
+.hero-chart-line {
+  animation: nav-hero-chart-draw 1.5s cubic-bezier(0.16, 1, 0.3, 1) 0.85s forwards;
+}
+
+.hero-chart-dot {
+  opacity: 0;
+  animation: nav-fade-in 0.4s ease 2.2s forwards;
+}
+
 /* ── Reduced motion: disable all animations ─────────────── */
 @media (prefers-reduced-motion: reduce) {
   .hero-animate,
@@ -229,7 +275,10 @@ layer(base);
   .kpi-tile,
   .chart-line,
   .chart-end-dot,
-  .live-dot {
+  .hero-chart-line,
+  .hero-chart-dot,
+  .live-dot,
+  .mockup-3d {
     animation: none !important;
     transition: none !important;
     opacity: 1 !important;
