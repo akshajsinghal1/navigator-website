@@ -4,7 +4,7 @@ import Contact from "@/components/Contact";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Contact Page | Template for Navigator",
+  title: "Contact Page | Navigator by ZCLAP Inc.",
   description: "This is Contact Page for Navigator",
   // other metadata
 };
@@ -14,7 +14,7 @@ const ContactPage = () => {
     <>
       <Breadcrumb
         pageName="Contact Page"
-        description="Lorem ipsum dolor sit amet, consectetur adipiscing elit. In varius eros eget sapien consectetur ultrices. Ut quis dapibus libero."
+        description="Talk to the Navigator team about running a daily executive briefing alongside your existing Tableau environment."
       />
 
       <Contact />

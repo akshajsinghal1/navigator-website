@@ -16,12 +16,13 @@ const problems = [
   {
     icon: (
       <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-        <circle cx="12" cy="12" r="9" />
-        <path d="M12 8v4l3 3" />
+        <rect x="3" y="9" width="4" height="7" rx="1" />
+        <rect x="10" y="9" width="4" height="7" rx="1" />
+        <rect x="17" y="9" width="4" height="7" rx="1" />
       </svg>
     ),
-    headline: "Insight arrives too late.",
-    body: "By the time the right report reaches the meeting, the decision is already made.",
+    headline: "No sense of priority.",
+    body: "Dashboards show every metric flat — they can't tell you which few matter today, whether because of where they stand now or because they're trending toward trouble.",
   },
   {
     icon: (
@@ -77,7 +78,7 @@ const Features = () => {
           <p className="text-sm font-medium text-body-color dark:text-body-color-dark">
             The bottleneck was never data.{" "}
             <span className="font-bold text-black dark:text-white">
-              It&apos;s decision velocity.
+              It&apos;s knowing what matters most today.
             </span>
           </p>
         </AnimateOnScroll>

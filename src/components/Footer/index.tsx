@@ -19,7 +19,7 @@ const Footer = () => {
                   </span>
                 </Link>
                 <p className="mb-8 text-base leading-relaxed text-body-color dark:text-body-color-dark">
-                  Embedded decision intelligence for organizations that move faster than their dashboards.
+                  A separate executive decision intelligence application that runs alongside your BI — for organizations that move faster than their dashboards.
                 </p>
                 {/* LinkedIn */}
                 <div className="flex items-center gap-4">

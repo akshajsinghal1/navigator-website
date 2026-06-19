@@ -5,7 +5,7 @@ const outcomes = [
   { stat: "→",  label: "Faster decisions",          body: "Intelligence arrives interpreted — the decision starts informed, not emotional." },
   { stat: "↑",  label: "Better alignment",           body: "Everyone works from the same narrative, not competing chart interpretations." },
   { stat: "×2", label: "Higher leverage from BI",    body: "The investment you&apos;ve already made becomes a decision engine, not a reporting archive." },
-  { stat: "↓",  label: "Less analytical overhead",   body: "Navigator handles construction and interpretation. Your people focus on judgment." },
+  { stat: "↓",  label: "Less time hunting",   body: "Navigator does the reading and prioritizing so leaders spend their time deciding, not digging through dashboards." },
 ];
 
 const Outcome = () => {

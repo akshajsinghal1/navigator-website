@@ -1,4 +1,5 @@
 import Link from "next/link";
+import BriefingDate from "@/components/Common/BriefingDate";
 
 /* ─────────────────────────────────────────────────────────
    KPI tile data for the in-hero product mockup
@@ -122,12 +123,19 @@ const Hero = () => {
                 </h1>
 
                 {/* Value proposition — one sentence */}
-                <p className="hero-animate hero-delay-3 mb-8 text-base leading-relaxed text-body-color dark:text-body-color-dark sm:text-lg">
+                <p className="hero-animate hero-delay-3 mb-4 text-base leading-relaxed text-body-color dark:text-body-color-dark sm:text-lg">
                   Navigator reads your Tableau data every morning and delivers a
                   personalized executive briefing to every leader.{" "}
                   <span className="font-semibold text-black dark:text-white">
-                    What changed. Why it matters. What to do.
+                    What matters today. Why it matters. What to do about it.
                   </span>
+                </p>
+
+                {/* Predictive + daily supporting line */}
+                <p className="hero-animate hero-delay-3 mb-8 text-base leading-relaxed text-body-color dark:text-body-color-dark">
+                  It surfaces what matters today — what&apos;s already off track,
+                  and what Navigator&apos;s predictive intelligence sees turning
+                  red soon — not just what already changed.
                 </p>
 
                 {/* CTAs */}
@@ -247,10 +255,10 @@ const Hero = () => {
                       <span className="text-xs text-white/60">Executive Briefing</span>
                     </div>
                     <div className="flex items-center gap-2.5">
-                      <span className="text-xs text-white/40">Mon Jun 9, 2026</span>
+                      <BriefingDate className="text-xs text-white/40" />
                       <span className="flex items-center gap-1.5 rounded-full bg-white/10 px-2 py-0.5 text-xs font-semibold text-white">
                         <span className="live-dot h-1.5 w-1.5 rounded-full bg-emerald-400" />
-                        Live
+                        Today
                       </span>
                     </div>
                   </div>

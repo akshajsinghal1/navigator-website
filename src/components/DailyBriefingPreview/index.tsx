@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef } from "react";
+import BriefingDate from "@/components/Common/BriefingDate";
 
 /* ─────────────────────────────────────────────────────────────
    Sub-components
@@ -208,8 +209,8 @@ const DailyBriefingPreview = () => {
               </h2>
 
               <p className="brief-reveal reveal mb-8 text-base text-body-color dark:text-body-color-dark sm:text-lg">
-                Navigator reads your live Tableau data each morning and delivers a
-                role-aware intelligence brief to every leader. No analyst. No hunting.
+                Navigator reads your Tableau data each morning and delivers a
+                role-aware intelligence brief to every leader. No hunting. No digging.
               </p>
 
               <ul className="brief-reveal reveal mb-10 space-y-3">
@@ -269,10 +270,12 @@ const DailyBriefingPreview = () => {
                     <span className="text-sm text-white/80">Executive Briefing</span>
                   </div>
                   <div className="flex items-center gap-3">
-                    <span className="text-xs text-white/65">Mon Jun 9, 2026 · 6:02 AM</span>
+                    <span className="text-xs text-white/65">
+                      <BriefingDate /> · 6:02 AM
+                    </span>
                     <span className="flex items-center gap-1.5 rounded-full bg-white/15 px-2.5 py-1 text-xs font-semibold text-white">
                       <span className="live-dot h-1.5 w-1.5 rounded-full bg-emerald-400" />
-                      Live
+                      Today
                     </span>
                   </div>
                 </div>

@@ -23,7 +23,7 @@ export default function Video() {
               The future of analytics is not better dashboards.
             </h2>
             <p className="mb-4 text-xl font-semibold text-primary">
-              It's embedded decision intelligence.
+              It's executive decision intelligence.
             </p>
             <p className="text-base text-body-color dark:text-body-color-dark sm:text-lg">
               Organizations don't gain advantage from information alone. They gain advantage from how quickly they interpret signals, how confidently they align decisions, and how effectively they execute responses.

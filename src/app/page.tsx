@@ -12,7 +12,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Navigator — Daily Executive Briefing by ZCLAP Inc.",
   description:
-    "Navigator connects to your existing Tableau environment and delivers a daily executive briefing — telling every leader what changed, why it matters, and what to do next.",
+    "Navigator is a separate executive decision intelligence application that runs alongside your Tableau BI — delivering a daily briefing that tells every leader what matters today, why it matters, and what to do about it, with predictive prioritization of the risks heading their way.",
 };
 
 /**
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
  *  1. Hero         — split layout: copy LEFT + product mockup RIGHT (above the fold)
  *  2. TrustStrip   — social proof / industry credibility strip
  *  3. Features     — the dashboard-to-decision gap (3 pain points)
- *  4. Testimonials — role-aware value: Executive / Ops Leader / Analyst
+ *  4. Testimonials — role-aware value: Executive / Operational Leader
  *  5. Pricing      — 4 core capabilities
  *  6. Outcome      — WHY outcomes + mid-page CTA
  *  7. Blog         — Enterprise security + FAQ

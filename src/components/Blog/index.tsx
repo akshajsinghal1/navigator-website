@@ -5,12 +5,12 @@ const faqData = [
   {
     question: "Do we have to replace our existing dashboards?",
     answer:
-      "No. Navigator works on top of your existing Tableau environment. Nothing gets migrated or rebuilt. It makes what you already have more valuable.",
+      "No. Navigator is a separate application that runs alongside your existing Tableau environment — nothing gets migrated, rebuilt, or replaced. Your dashboards stay exactly as they are. Navigator reads from them and tells leaders what matters today.",
   },
   {
     question: "How long does setup take?",
     answer:
-      "From connection to a working multi-persona intelligence platform is typically minutes, not months. Navigator does the construction automatically.",
+      "From connection to a working daily executive briefing is typically minutes, not months. Navigator imports the data it needs and does the construction automatically.",
   },
   {
     question: "Does it work with any workbook?",
@@ -20,24 +20,24 @@ const faqData = [
   {
     question: "How current is the intelligence?",
     answer:
-      "Navigator monitors your data continuously and regenerates its briefs whenever your data meaningfully changes — so the decision layer is always current.",
+      "Navigator rebuilds your briefing fresh each day from your latest Tableau data — a once-a-day read, not real-time monitoring. It surfaces what matters today: what's already off track, plus what its predictive intelligence sees turning red soon.",
   },
   {
     question: "What makes this different from our BI tool's AI features?",
     answer:
-      "Most BI AI answers questions you type. Navigator proactively designs the metrics, builds the dashboards, writes the interpretation, and tells you what needs attention — before you ask.",
+      "Most BI AI answers questions you type. Navigator is a separate executive application that runs alongside your BI: it proactively prioritizes what matters today, uses predictive intelligence to flag the metrics heading for trouble, and recommends the next best action — before you ask. It doesn't replace your dashboards; it tells you which few signals deserve attention.",
   },
   {
     question: "Who is it built for?",
     answer:
-      "Any organization that has invested in BI but still finds decisions outpacing their dashboards. If there's distance between your insight and your action, Navigator is built to close it.",
+      "Executives and operational leaders at organizations that have invested in BI but still struggle to know what matters most each day. If there's distance between your insight and your action, Navigator is built to close it.",
   },
 ];
 
 const securityPoints = [
-  "Reads, never rewrites — Navigator connects to your existing environment as a read layer. It never modifies your source systems, reports, or data.",
+  "Isolated and tenant-segregated — Navigator imports the metrics and source data it needs into its own dedicated tenant, fully isolated from every other customer and encrypted in transit and at rest. Your data is never commingled.",
+  "Read-only at the source — Navigator authenticates with your existing Tableau access token and reads your data without ever modifying your source systems, reports, or workbooks.",
   "Credential-secure — authentication uses your existing secure access tokens. Credentials are never exposed or stored in plain text.",
-  "Privacy-first by design — sensitive data stays within your environment's trust boundary.",
   "Built on your existing governance — Navigator inherits the access and permission model you already trust.",
 ];
 

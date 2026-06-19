@@ -10,7 +10,17 @@ const capabilities = [
       </svg>
     ),
     title: "Daily Executive Briefing",
-    body: "Every morning: what changed, why it matters, what to do — delivered automatically.",
+    body: "Every morning: what matters today, why it matters, and what to do — delivered automatically.",
+  },
+  {
+    icon: (
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M3 17l6-6 4 4 8-8"/>
+        <path d="M17 7h4v4"/>
+      </svg>
+    ),
+    title: "Predictive Prioritization",
+    body: "Navigator shows the top-priority items that matter today. Some are already red or yellow, ranked by how important they are to the business. Others look fine today but are heading for trouble — Navigator's predictive intelligence pulls those forward and flags them while there's still time to act, turning a wall of green into the few signals that deserve attention.",
   },
   {
     icon: (
@@ -21,7 +31,7 @@ const capabilities = [
       </svg>
     ),
     title: "Role-Aware Intelligence",
-    body: "Executives get headlines. Managers get levers. Analysts get depth. One platform, three perspectives.",
+    body: "Executives get the headline; operational leaders get the specific lever to pull. One application, tuned to each decision-maker.",
   },
   {
     icon: (
@@ -38,8 +48,8 @@ const capabilities = [
         <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
       </svg>
     ),
-    title: "Always Current, Zero Maintenance",
-    body: "Navigator monitors your data continuously. When things change, the intelligence refreshes automatically.",
+    title: "Zero Maintenance",
+    body: "Your briefing is rebuilt fresh each day from your latest Tableau data. No dashboards to build, no reports to maintain.",
   },
 ];
 

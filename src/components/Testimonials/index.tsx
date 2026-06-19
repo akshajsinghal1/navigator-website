@@ -21,16 +21,6 @@ const personas = [
     headline: "Know which lever to pull — and where.",
     body: "Navigator points to the specific team, region, or segment where your intervention changes the outcome.",
   },
-  {
-    role: "For the Analyst",
-    icon: (
-      <svg width="26" height="26" viewBox="0 0 32 32" fill="none">
-        <path d="M4 28V4h4v16l4-8 4 8 4-12 4 12V4h4v24H4z" fill="currentColor"/>
-      </svg>
-    ),
-    headline: "Skip the dashboard build. Focus on judgment.",
-    body: "Navigator handles the construction and continuous interpretation so your team spends time on what matters.",
-  },
 ];
 
 const Testimonials = () => {
@@ -49,9 +39,9 @@ const Testimonials = () => {
           </h2>
         </AnimateOnScroll>
 
-        <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+        <div className="mx-auto grid max-w-[820px] grid-cols-1 gap-6 md:grid-cols-2">
           {personas.map((p, i) => (
-            <AnimateOnScroll key={i} delay={(i as 0 | 1 | 2)}>
+            <AnimateOnScroll key={i} delay={(i as 0 | 1)}>
               <div className="h-full rounded-xl border border-stroke bg-white p-7 shadow-one dark:border-strokedark dark:bg-gray-dark">
                 <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary">
                   {p.icon}

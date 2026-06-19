@@ -15,13 +15,13 @@ const steps = [
     number: "03",
     title: "Design",
     description:
-      "Role-aware dashboards and KPIs are built automatically — framed as the questions executives, managers, and analysts actually ask.",
+      "Role-aware briefings and KPIs are built automatically — framed as the questions executives and operational leaders actually ask.",
   },
   {
     number: "04",
     title: "Deliver & Refresh",
     description:
-      "Every morning, every leader receives a briefing: what changed, why it matters, what to do. Regenerated automatically as your data moves.",
+      "Every morning, every leader receives a briefing: what matters today, why it matters, what to do. Rebuilt fresh each day from your latest data.",
   },
 ];
 

@@ -3,7 +3,7 @@ import Link from "next/link";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Sign Up Page | Template for Navigator",
+  title: "Sign Up Page | Navigator by ZCLAP Inc.",
   description: "This is Sign Up Page for Navigator",
   // other metadata
 };

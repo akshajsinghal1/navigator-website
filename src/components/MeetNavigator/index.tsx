@@ -10,14 +10,14 @@ const navigatorPoints = [
       'It doesn\'t just re-skin your existing charts. It constructs new KPIs framed as the questions leaders actually ask: "Which facilities are at capacity risk tomorrow?" not "Bed Occupancy %."',
   },
   {
-    title: "Builds a dashboard for every decision-maker.",
+    title: "Speaks to every decision-maker.",
     description:
-      "Executives, managers, and analysts each get a surface tuned to how they think and what they own.",
+      "Executives and operational leaders each get a view tuned to how they think and what they own.",
   },
   {
     title: "Writes the brief.",
     description:
-      "Every metric arrives with context, trend, risk, and the one insight that matters — refreshed continuously as your data changes.",
+      "Every metric arrives with context, trend, risk, and the one insight that matters — rebuilt fresh each day from your latest data.",
   },
 ];
 
@@ -33,10 +33,10 @@ const MeetNavigator = () => {
                 Meet Navigator
               </h2>
               <p className="mb-6 text-base leading-relaxed text-body-color dark:text-body-color-dark sm:text-lg">
-                Navigator reads your BI the way an analyst would — then builds the decision layer your dashboards never could.
+                Navigator reads your Tableau data the way a seasoned operator would — then builds the daily decision intelligence your dashboards never could.
               </p>
               <p className="mb-6 text-base leading-relaxed text-body-color dark:text-body-color-dark">
-                Point Navigator at your Tableau environment. In minutes, it does what would take a team of analysts weeks:
+                Point Navigator at your Tableau environment. In minutes, it does what would take a team weeks:
               </p>
               <p className="text-base font-semibold text-black dark:text-white">
                 You already have the data. Navigator gives it a point of view.

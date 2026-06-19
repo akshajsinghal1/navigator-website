@@ -8,7 +8,7 @@ const AboutSectionTwo = () => {
           </h2>
           <p className="text-xl font-semibold text-primary">Navigator tells you the story.</p>
           <p className="mt-4 text-base text-body-color dark:text-body-color-dark sm:text-lg">
-            Every morning — and every time your data meaningfully changes — Navigator generates an intelligence brief for each leader. Not a chart. A read on the situation.
+            Every morning, Navigator generates an intelligence brief for each leader. Not a chart. A read on the situation.
           </p>
         </div>
 
@@ -37,7 +37,7 @@ const AboutSectionTwo = () => {
           </div>
 
           <p className="mt-8 text-center text-base text-body-color dark:text-body-color-dark">
-            That narrative is grounded in your real numbers, refreshed continuously, and written for the person reading it. The CFO sees business impact. The operations manager sees the lever to pull. The analyst sees the underlying pattern.
+            That narrative is grounded in your real numbers, rebuilt fresh each day, and written for the person reading it. The CFO sees business impact. The operational leader sees the lever to pull.
           </p>
           <p className="mt-4 text-center text-base font-semibold text-black dark:text-white">
             This is the difference between seeing the data and acting on it.
