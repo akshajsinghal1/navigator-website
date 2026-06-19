@@ -2,36 +2,30 @@
 import { useState } from "react";
 
 const faqData = [
-  {
-    question: "Do we have to replace our existing dashboards?",
-    answer:
-      "No. Navigator is a separate application that runs alongside your existing Tableau environment — nothing gets migrated, rebuilt, or replaced. Your dashboards stay exactly as they are. Navigator reads from them and tells leaders what matters today.",
-  },
-  {
-    question: "How long does setup take?",
-    answer:
-      "From connection to a working daily executive briefing is typically minutes, not months. Navigator imports the data it needs and does the construction automatically.",
-  },
-  {
-    question: "Does it work with any workbook?",
-    answer:
-      "Yes. Navigator is workbook-agnostic — it reads whatever structure your data has and builds intelligence around it. Nothing is hardcoded to a specific industry or schema.",
-  },
-  {
-    question: "How current is the intelligence?",
-    answer:
-      "Navigator rebuilds your briefing fresh each day from your latest Tableau data — a once-a-day read, not real-time monitoring. It surfaces what matters today: what's already off track, plus what its predictive intelligence sees turning red soon.",
-  },
-  {
-    question: "What makes this different from our BI tool's AI features?",
-    answer:
-      "Most BI AI answers questions you type. Navigator is a separate executive application that runs alongside your BI: it proactively prioritizes what matters today, uses predictive intelligence to flag the metrics heading for trouble, and recommends the next best action — before you ask. It doesn't replace your dashboards; it tells you which few signals deserve attention.",
-  },
-  {
-    question: "Who is it built for?",
-    answer:
-      "Executives and operational leaders at organizations that have invested in BI but still struggle to know what matters most each day. If there's distance between your insight and your action, Navigator is built to close it.",
-  },
+    {
+        question: "Do we have to replace our existing dashboards?",
+        answer: "No. Navigator is a separate application that runs alongside your existing Tableau environment — nothing is migrated, rebuilt, or replaced. It reads your data and turns it into a daily executive briefing, making the BI investment you already have more valuable."
+    },
+    {
+        question: "How long does setup take?",
+        answer: "Minutes, not months. Installation is initiated by an executive, and the only step required of IT is creating a Tableau access token. Navigator then connects, imports your metrics and data into its own environment, interprets them, and assembles each persona's daily briefing automatically — no IT project, no dashboards to build."
+    },
+    {
+        question: "Does it work with any workbook?",
+        answer: "Yes. Navigator reads whatever structure your Tableau data has and builds the intelligence around it — using your existing KPIs, their metadata, and the industry you select at setup. Nothing is hardcoded to a specific schema or industry."
+    },
+    {
+        question: "How current is the intelligence?",
+        answer: "Navigator delivers a fresh briefing each day, rebuilt from your latest Tableau data. It's a daily decision briefing, not a real-time monitor — you start each morning with what matters now and what's trending toward a problem, with no dashboards to watch."
+    },
+    {
+        question: "What makes this different from our BI tool's AI features?",
+        answer: "Most BI AI answers questions you type. Navigator works proactively: it reads your existing metrics, prioritizes what matters today — including what looks fine now but is heading for trouble — explains why each item matters, and recommends what to do, before you ask. And it's a separate executive application, not a feature added to the dashboards leaders already avoid."
+    },
+    {
+        question: "Who is it built for?",
+        answer: "Decision-makers — executives and operational leaders — at organizations that have invested in BI but whose leaders still can't quickly see what needs their attention. Wherever there's a gap between insight and action, Navigator is built to close it."
+    }
 ];
 
 const securityPoints = [
