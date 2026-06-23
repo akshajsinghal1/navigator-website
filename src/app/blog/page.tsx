@@ -5,7 +5,7 @@ import Breadcrumb from "@/components/Common/Breadcrumb";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Blog Page | Navigator by ZCLAP Inc.",
+  title: "Blog Page | Navigator",
   description: "This is Blog Page for Navigator",
   // other metadata
 };

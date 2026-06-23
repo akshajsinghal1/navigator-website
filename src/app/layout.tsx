@@ -3,10 +3,12 @@
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import ScrollToTop from "@/components/ScrollToTop";
-import { Inter } from "next/font/google";
 import "../styles/index.css";
 
-const inter = Inter({ subsets: ["latin"] });
+/* Inter is loaded via the @import in styles/index.css and applied in the
+   base layer (body { font-family: "Inter", sans-serif }). This keeps the
+   build self-contained and avoids a hard build-time dependency on the
+   Google Fonts API. */
 
 export default function RootLayout({
   children,
@@ -15,13 +17,14 @@ export default function RootLayout({
 }) {
   return (
     <html suppressHydrationWarning lang="en">
-      {/*
-        <head /> will contain the components returned by the nearest parent
-        head.js. Find out more at https://beta.nextjs.org/docs/api-reference/file-conventions/head
-      */}
-      <head />
+      <head>
+        <link rel="icon" href="/favicon.ico" sizes="any" />
+        <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+        <meta name="theme-color" content="#0B1F2A" />
+      </head>
 
-      <body className={`bg-[#FCFCFC] dark:bg-black ${inter.className}`}>
+      <body className="bg-white text-ink antialiased dark:bg-bg-color-dark">
         <Providers>
           <div className="isolate">
             <Header />

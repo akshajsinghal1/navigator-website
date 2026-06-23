@@ -10,12 +10,15 @@ const Footer = () => {
             {/* Brand column */}
             <div className="w-full px-4 md:w-1/2 lg:w-4/12 xl:w-5/12">
               <div className="mb-12 max-w-[360px] lg:mb-16">
-                <Link href="/" className="mb-6 inline-block">
-                  <span className="text-2xl font-bold text-black dark:text-white">
+                <Link href="/" className="mb-5 inline-flex items-center gap-2.5">
+                  <svg viewBox="0 0 40 40" className="h-7 w-7" aria-hidden="true">
+                    <line x1="6" y1="27" x2="34" y2="27" className="stroke-navy dark:stroke-[#9FB1BD]" strokeWidth="2" strokeLinecap="round" />
+                    <circle cx="14" cy="27" r="3.6" fill="#3FB6A8" />
+                    <circle cx="27" cy="14" r="6" fill="none" stroke="#1E6FD9" strokeWidth="2" className="dark:stroke-[#5AA0F2]" />
+                    <circle cx="27" cy="14" r="2.8" fill="#1E6FD9" className="dark:fill-[#5AA0F2]" />
+                  </svg>
+                  <span className="text-2xl font-bold tracking-wide text-black dark:text-white">
                     Navigator
-                  </span>
-                  <span className="ml-2 text-sm text-body-color dark:text-body-color-dark">
-                    by ZCLAP Inc.
                   </span>
                 </Link>
                 <p className="mb-8 text-base leading-relaxed text-body-color dark:text-body-color-dark">
@@ -24,7 +27,7 @@ const Footer = () => {
                 {/* LinkedIn */}
                 <div className="flex items-center gap-4">
                   <a
-                    href="https://www.linkedin.com/company/zclap"
+                    href="https://www.linkedin.com/company/navigator"
                     aria-label="LinkedIn"
                     target="_blank"
                     rel="noopener noreferrer"
@@ -77,18 +80,16 @@ const Footer = () => {
                 </h2>
                 <ul>
                   <li>
-                    <a
-                      href="https://zclap.com"
-                      target="_blank"
-                      rel="noopener noreferrer"
+                    <Link
+                      href="/#how-it-works"
                       className="mb-4 inline-block text-base text-body-color duration-300 hover:text-primary dark:text-body-color-dark dark:hover:text-primary"
                     >
-                      About ZCLAP
-                    </a>
+                      How It Works
+                    </Link>
                   </li>
                   <li>
                     <a
-                      href="https://www.linkedin.com/company/zclap"
+                      href="https://www.linkedin.com/company/navigator"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="mb-4 inline-block text-base text-body-color duration-300 hover:text-primary dark:text-body-color-dark dark:hover:text-primary"
@@ -98,7 +99,7 @@ const Footer = () => {
                   </li>
                   <li>
                     <a
-                      href="mailto:hello@zclap.com"
+                      href="mailto:hello@navigator.com"
                       className="mb-4 inline-block text-base text-body-color duration-300 hover:text-primary dark:text-body-color-dark dark:hover:text-primary"
                     >
                       Contact
@@ -132,8 +133,8 @@ const Footer = () => {
 
           <div className="h-px w-full bg-linear-to-r from-transparent via-[#D2D8E183] to-transparent dark:via-[#959CB183]"></div>
           <div className="py-8">
-            <p className="text-center text-base text-body-color dark:text-white">
-              © 2026 ZCLAP Inc. All rights reserved.
+            <p className="text-center text-base text-body-color dark:text-body-color-dark">
+              © 2026 Navigator. All rights reserved.
             </p>
           </div>
         </div>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" role="img" aria-label="Navigator mark">
+  <!-- Duo Horizon mark only (transparent) -->
+  <line x1="6" y1="27" x2="34" y2="27" stroke="#12344D" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="14" cy="27" r="3.8" fill="#3FB6A8"/>
+  <circle cx="27" cy="14" r="6.4" fill="none" stroke="#1E6FD9" stroke-width="2"/>
+  <circle cx="27" cy="14" r="2.9" fill="#1E6FD9"/>
+</svg>

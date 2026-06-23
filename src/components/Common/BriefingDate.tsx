@@ -17,10 +17,9 @@ const BriefingDate = ({ className = "" }: { className?: string }) => {
   useEffect(() => {
     setLabel(
       new Date().toLocaleDateString("en-US", {
-        weekday: "short",
-        month: "short",
+        weekday: "long",
+        month: "long",
         day: "numeric",
-        year: "numeric",
       }),
     );
   }, []);

@@ -4,7 +4,7 @@ import Contact from "@/components/Contact";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Contact Page | Navigator by ZCLAP Inc.",
+  title: "Contact Page | Navigator",
   description: "This is Contact Page for Navigator",
   // other metadata
 };

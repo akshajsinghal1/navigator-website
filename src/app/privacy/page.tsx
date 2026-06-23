@@ -3,16 +3,16 @@ import Breadcrumb from "@/components/Common/Breadcrumb";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Navigator by ZCLAP Inc.",
+  title: "Privacy Policy | Navigator",
   description:
-    "How ZCLAP Inc. handles data in Navigator — a separate executive decision intelligence application that imports your Tableau data into a dedicated, isolated tenant, encrypted in transit and at rest.",
+    "How Navigator handles data — a separate executive decision intelligence application that imports your Tableau data into a dedicated, isolated tenant, encrypted in transit and at rest.",
 };
 
 const sections = [
   {
     heading: "1. Who we are",
     body: [
-      "Navigator is an executive decision intelligence application operated by ZCLAP Inc. (“ZCLAP,” “we,” “us,” or “our”). Navigator is a separate application that runs alongside your existing business intelligence (BI) environment and delivers a daily briefing telling leaders what matters today, why it matters, and what to do about it.",
+      "Navigator is an executive decision intelligence application operated by Navigator. (“Navigator,” “we,” “us,” or “our”). Navigator is a separate application that runs alongside your existing business intelligence (BI) environment and delivers a daily briefing telling leaders what matters today, why it matters, and what to do about it.",
       "This Privacy Policy explains what information we collect, how we use and protect it, and the choices available to you. It applies to the Navigator application, the navigator marketing website, and related services (together, the “Services”).",
     ],
   },
@@ -60,7 +60,7 @@ const sections = [
     bullets: [
       "Service providers / sub-processors — vetted vendors (for example, cloud hosting and infrastructure providers) who process data on our behalf under contractual confidentiality and security obligations.",
       "Within your organization — your authorized users and administrators, according to the permissions you configure.",
-      "Legal and safety — where required by law, regulation, legal process, or to protect the rights, property, or safety of ZCLAP, our customers, or others.",
+      "Legal and safety — where required by law, regulation, legal process, or to protect the rights, property, or safety of Navigator, our customers, or others.",
       "Business transfers — in connection with a merger, acquisition, or sale of assets, subject to the protections of this Policy.",
     ],
   },
@@ -74,14 +74,14 @@ const sections = [
   {
     heading: "7. Your rights and choices",
     body: [
-      "Depending on your location, you may have rights to access, correct, export, restrict, or delete your personal information, and to object to certain processing. Where ZCLAP acts as a processor on behalf of a customer, we will direct individual requests to the relevant customer (the data controller) and support them in responding.",
+      "Depending on your location, you may have rights to access, correct, export, restrict, or delete your personal information, and to object to certain processing. Where Navigator acts as a processor on behalf of a customer, we will direct individual requests to the relevant customer (the data controller) and support them in responding.",
       "To exercise any of these rights, contact us at the address below. We may need to verify your identity before acting on a request.",
     ],
   },
   {
     heading: "8. International data transfers",
     body: [
-      "ZCLAP may process and store data in countries other than the one in which you are located. Where we transfer personal data across borders, we use appropriate safeguards consistent with applicable data-protection laws.",
+      "Navigator may process and store data in countries other than the one in which you are located. Where we transfer personal data across borders, we use appropriate safeguards consistent with applicable data-protection laws.",
     ],
   },
   {
@@ -105,7 +105,7 @@ const sections = [
   {
     heading: "12. Contact us",
     body: [
-      "If you have questions about this Privacy Policy or how we handle data, contact ZCLAP Inc. at hello@zclap.com.",
+      "If you have questions about this Privacy Policy or how we handle data, contact Navigator. at hello@navigator.com.",
     ],
   },
 ];
@@ -115,7 +115,7 @@ const PrivacyPolicyPage = () => {
     <>
       <Breadcrumb
         pageName="Privacy Policy"
-        description="How ZCLAP Inc. collects, uses, and protects data in Navigator — a separate executive decision intelligence application that imports your Tableau data into a dedicated, isolated tenant."
+        description="How Navigator collects, uses, and protects data in Navigator — a separate executive decision intelligence application that imports your Tableau data into a dedicated, isolated tenant."
       />
 
       <section className="pb-16 pt-8 md:pb-20 lg:pb-28">

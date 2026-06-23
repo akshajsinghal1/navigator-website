@@ -32,7 +32,7 @@ const Contact = () => {
             See what Navigator does with your own Tableau data — in 20 minutes.
           </p>
           <Link
-            href="mailto:hello@zclap.com?subject=Navigator Demo Request"
+            href="mailto:hello@navigator.com?subject=Navigator Demo Request"
             className="inline-block rounded-xs bg-white px-10 py-4 text-base font-bold text-primary shadow-sign-up duration-300 ease-in-out hover:bg-white/90"
           >
             Request a Demo

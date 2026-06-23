@@ -5,7 +5,7 @@ import Breadcrumb from "@/components/Common/Breadcrumb";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "About Navigator — Executive Decision Intelligence by ZCLAP Inc.",
+  title: "About Navigator — Executive Decision Intelligence by Navigator",
   description:
     "Navigator is a separate executive decision intelligence application that runs alongside your Tableau BI, delivering a daily briefing on what matters today for executives and operational leaders.",
 };

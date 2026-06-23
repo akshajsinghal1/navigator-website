@@ -58,16 +58,18 @@ const Header = () => {
               >
                 <Image
                   src="/images/logo/logo-2.svg"
-                  alt="logo"
-                  width={140}
-                  height={30}
+                  alt="Navigator"
+                  width={150}
+                  height={27}
+                  priority
                   className="w-full dark:hidden"
                 />
                 <Image
                   src="/images/logo/logo.svg"
-                  alt="logo"
-                  width={140}
-                  height={30}
+                  alt="Navigator"
+                  width={150}
+                  height={27}
+                  priority
                   className="hidden w-full dark:block"
                 />
               </Link>
@@ -161,7 +163,7 @@ const Header = () => {
               <div className="flex items-center justify-end pr-16 lg:pr-0">
                 <Link
                   href="/#contact"
-                  className="ease-in-up shadow-btn hover:shadow-btn-hover bg-primary hover:bg-primary/90 hidden rounded-xs px-8 py-3 text-base font-medium text-white transition duration-300 md:block md:px-9 lg:px-6 xl:px-9"
+                  className="ease-in-up shadow-btn hover:shadow-btn-hover bg-primary hover:bg-navy hidden rounded-lg px-8 py-3 text-base font-semibold text-white transition duration-300 md:block md:px-9 lg:px-6 xl:px-9"
                 >
                   Request a Demo
                 </Link>

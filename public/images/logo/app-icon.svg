@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Navigator app icon">
+  <!-- App icon: Duo Horizon mark on navy rounded square -->
+  <rect width="64" height="64" rx="14" fill="#12344D"/>
+  <line x1="16" y1="44" x2="48" y2="44" stroke="#9FB1BD" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="25" cy="44" r="4.6" fill="#3FB6A8"/>
+  <circle cx="41" cy="27" r="8" fill="none" stroke="#5AA0F2" stroke-width="2.6"/>
+  <circle cx="41" cy="27" r="3.6" fill="#5AA0F2"/>
+</svg>

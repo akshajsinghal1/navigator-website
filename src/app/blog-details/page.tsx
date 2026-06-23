@@ -5,7 +5,7 @@ import Image from "next/image";
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Blog Details Page | Navigator by ZCLAP Inc.",
+  title: "Blog Details Page | Navigator",
   description: "This is Blog Details Page for Navigator",
   // other metadata
 };

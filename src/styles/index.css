@@ -17,17 +17,37 @@ layer(base);
   --color-current: currentColor;
   --color-transparent: transparent;
   --color-white: #ffffff;
-  --color-black: #121723;
-  --color-dark: #1d2430;
-  --color-primary: #f06a31;
-  --color-yellow: #fbb040;
-  --color-bg-color-dark: #171c28;
 
-  --color-body-color: #788293;
-  --color-body-color-dark: #959cb1;
+  /* ───────────────────────────────────────────────────────────
+     NAVIGATOR BRAND PALETTE  (Brand Guidelines §5.3 — source of truth)
+     Deep, premium base tones carry authority. The signal trio
+     (red / amber / green) is reserved STRICTLY for metric state.
+  ─────────────────────────────────────────────────────────── */
+  --color-ink: #0b1f2a;          /* Primary text / high-gravitas surfaces */
+  --color-navy: #12344d;         /* Headings, wordmark, dark UI backgrounds */
+  --color-signal-blue: #1e6fd9;  /* Primary accent — lifted "ahead" signal */
+  --color-teal: #3fb6a8;         /* Foresight accent — present-state signal */
+  --color-slate: #5a6b76;        /* Secondary text, captions, supporting UI */
+  --color-mist: #eaf1f6;         /* Pale fills, callouts, section backgrounds */
+  --color-signal-red: #d14b4b;   /* Metric state only: critical */
+  --color-signal-amber: #e8a33d; /* Metric state only: caution */
+  --color-signal-green: #3b9e6a; /* Metric state only: healthy */
 
-  --color-stroke-stroke: #e3e8ef;
-  --color-stroke-dark: #353943;
+  /* Template aliases remapped → brand palette, so every existing
+     utility (text-primary, text-black, bg-gray-light, …) rebrands. */
+  --color-black: #0b1f2a;        /* Ink — headings read near-black w/ navy depth */
+  --color-dark: #12344d;         /* Deep Navy */
+  --color-primary: #1e6fd9;      /* Signal Blue */
+  --color-yellow: #e8a33d;       /* Signal Amber */
+  --color-bg-color-dark: #0a1c26;
+
+  --color-body-color: #5a6b76;        /* Slate — accessible secondary text */
+  --color-body-color-dark: #9fb1bd;
+
+  --color-stroke: #d9e2ea;
+  --color-strokedark: #1e3a4c;
+  --color-stroke-stroke: #d9e2ea;
+  --color-stroke-dark: #1e3a4c;
 
   --color-gray-50: #f9fafb;
   --color-gray-100: #f3f4f6;
@@ -40,8 +60,8 @@ layer(base);
   --color-gray-800: #1f2937;
   --color-gray-900: #111827;
   --color-gray-950: #030712;
-  --color-gray-dark: #1e232e;
-  --color-gray-light: #f0f2f9;
+  --color-gray-dark: #0e2735;  /* dark-mode card/surface — deep navy ink */
+  --color-gray-light: #eaf1f6; /* Mist — section backgrounds & pale fills */
 
   --shadow-sign-up: 0px 5px 10px rgba(4, 10, 34, 0.2);
   --shadow-one: 0px 2px 3px rgba(7, 7, 77, 0.05);
@@ -246,11 +266,18 @@ layer(base);
 
 .mockup-shadow {
   box-shadow:
-    0 0 0 1px rgba(0, 0, 0, 0.05),
-    0 4px 8px  rgba(0, 0, 0, 0.04),
-    0 12px 40px rgba(0, 0, 0, 0.10),
-    0 24px 64px rgba(0, 0, 0, 0.06),
-    0 4px 20px  rgba(240, 106, 49, 0.09);
+    0 0 0 1px rgba(11, 31, 42, 0.06),
+    0 4px 8px  rgba(11, 31, 42, 0.05),
+    0 12px 40px rgba(11, 31, 42, 0.12),
+    0 24px 64px rgba(11, 31, 42, 0.08),
+    0 4px 24px  rgba(30, 111, 217, 0.10);
+}
+
+/* Tabular lining numerals for data/metrics (Brand Guidelines §5.4) */
+.tabular-nums,
+.metric {
+  font-variant-numeric: tabular-nums lining-nums;
+  font-feature-settings: "tnum" 1, "lnum" 1;
 }
 
 /* ── Hero product chart (CSS draw — runs on page load) ───── */
