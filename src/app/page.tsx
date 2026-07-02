@@ -21,8 +21,8 @@ export const metadata: Metadata = {
  *
  *  1. Hero          — tagline + ranked-priority briefing card (above the fold)
  *  2. TrustStrip    — industry credibility strip
- *  3. Features      — the problem: dashboards, no direction (analysis paralysis)
- *  4. HowItWorks    — Zero-Touch Install → prioritize → daily briefing
+ *  3. Features      — the problem: dashboards, no direction
+ *  4. HowItWorks    — Light-Touch Install → prioritize → daily briefing
  *  5. Testimonials  — who it's for: Executive / Operational Leader
  *  6. Pricing       — core capabilities
  *  7. Outcome       — outcomes + mid-page CTA

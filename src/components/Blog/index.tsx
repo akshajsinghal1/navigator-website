@@ -25,6 +25,14 @@ const faqData = [
     {
         question: "Who is it built for?",
         answer: "Decision-makers — executives and operational leaders — at organizations that have invested in BI but whose leaders still can't quickly see what needs their attention. Wherever there's a gap between insight and action, Navigator is built to close it."
+    },
+    {
+        question: "I own our Tableau environment — what does Navigator require from us?",
+        answer: "Very little. It's a light-touch install: one step for IT — issuing a Tableau access token — plus a thin activation assist. There's nothing to migrate, rebuild, or maintain. Navigator connects read-only, imports what it needs into its own isolated, encrypted tenant, and inherits the access model you already trust."
+    },
+    {
+        question: "Does Navigator replace or change our Tableau setup?",
+        answer: "No. Navigator complements Tableau — it runs alongside your existing environment and never modifies your source systems, reports, or workbooks. For the team that owns Tableau, it makes the investment you've already made more valuable by turning it into daily decisions for leaders, with no added operational burden."
     }
 ];
 

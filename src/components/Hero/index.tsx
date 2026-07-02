@@ -8,10 +8,10 @@ import BriefingDate from "@/components/Common/BriefingDate";
 ───────────────────────────────────────────────────────── */
 const DuoMark = ({ className = "" }: { className?: string }) => (
   <svg viewBox="0 0 40 40" className={className} aria-hidden="true">
-    <line x1="6" y1="27" x2="34" y2="27" stroke="#9FB1BD" strokeWidth="2" strokeLinecap="round" />
+    <line x1="6" y1="27" x2="34" y2="27" stroke="#EAF1F6" strokeWidth="2" strokeLinecap="round" />
     <circle cx="14" cy="27" r="3.6" fill="#3FB6A8" />
-    <circle cx="27" cy="14" r="6" fill="none" stroke="#5AA0F2" strokeWidth="2" />
-    <circle cx="27" cy="14" r="2.8" fill="#5AA0F2" />
+    <circle cx="27" cy="14" r="6" fill="none" stroke="#3FB6A8" strokeWidth="2" />
+    <circle cx="27" cy="14" r="2.8" fill="#1E6FD9" />
   </svg>
 );
 
@@ -113,7 +113,7 @@ const Hero = () => {
               <div className="hero-animate hero-delay-5 mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-body-color dark:text-body-color-dark">
                 {[
                   "Runs alongside Tableau",
-                  "Zero-Touch install",
+                  "Light-Touch install",
                   "Isolated, encrypted tenant",
                 ].map((t, i) => (
                   <span key={i} className="flex items-center gap-1.5">

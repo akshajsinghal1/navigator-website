@@ -61,6 +61,33 @@ const Testimonials = () => {
           ))}
         </div>
 
+        {/* Secondary audience — the Tableau Application Owner as enabler,
+            never the buyer (Brand Guidelines v2 §1.5 / §6.2). Kept visually
+            subordinate to the two executive personas above. */}
+        <AnimateOnScroll className="mx-auto mt-6 max-w-[820px]">
+          <div className="flex items-start gap-4 rounded-xl border border-stroke bg-white/60 p-6 dark:border-strokedark dark:bg-gray-dark/50">
+            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-teal/10 text-teal">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.5 1.5" />
+                <path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.5-1.5" />
+              </svg>
+            </div>
+            <div>
+              <p className="mb-1 text-xs font-semibold uppercase tracking-wide text-teal">
+                For the Tableau Application Owner
+              </p>
+              <p className="text-sm leading-relaxed text-body-color dark:text-body-color-dark">
+                Navigator complements your Tableau environment — it never replaces
+                it. A light-touch install (one access token, a thin activation
+                assist) keeps IT effort minimal, with nothing to rebuild or
+                maintain. It reads your data read-only into an isolated, secure
+                tenant — turning the investment you already own into daily
+                decisions for your leaders.
+              </p>
+            </div>
+          </div>
+        </AnimateOnScroll>
+
       </div>
     </section>
   );

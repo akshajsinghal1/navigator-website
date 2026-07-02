@@ -12,10 +12,10 @@ const Footer = () => {
               <div className="mb-12 max-w-[360px] lg:mb-16">
                 <Link href="/" className="mb-5 inline-flex items-center gap-2.5">
                   <svg viewBox="0 0 40 40" className="h-7 w-7" aria-hidden="true">
-                    <line x1="6" y1="27" x2="34" y2="27" className="stroke-navy dark:stroke-[#9FB1BD]" strokeWidth="2" strokeLinecap="round" />
+                    <line x1="6" y1="27" x2="34" y2="27" className="stroke-navy dark:stroke-[#EAF1F6]" strokeWidth="2" strokeLinecap="round" />
                     <circle cx="14" cy="27" r="3.6" fill="#3FB6A8" />
-                    <circle cx="27" cy="14" r="6" fill="none" stroke="#1E6FD9" strokeWidth="2" className="dark:stroke-[#5AA0F2]" />
-                    <circle cx="27" cy="14" r="2.8" fill="#1E6FD9" className="dark:fill-[#5AA0F2]" />
+                    <circle cx="27" cy="14" r="6" fill="none" stroke="#3FB6A8" strokeWidth="2" />
+                    <circle cx="27" cy="14" r="2.8" fill="#1E6FD9" />
                   </svg>
                   <span className="text-2xl font-bold tracking-wide text-black dark:text-white">
                     Navigator

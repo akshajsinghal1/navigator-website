@@ -52,6 +52,9 @@ const Features = () => {
             <br />
             They don&apos;t have direction.
           </h2>
+          <p className="mx-auto mt-4 max-w-[520px] text-base text-body-color dark:text-body-color-dark">
+            Each click of a dashboard gets you further from a decision.
+          </p>
         </AnimateOnScroll>
 
         {/* 3-column pain points */}

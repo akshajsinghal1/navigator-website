@@ -1,13 +1,13 @@
 import AnimateOnScroll from "@/components/Common/AnimateOnScroll";
 
-/* Brand Guidelines §1.6 (Isolated, secure architecture / Zero-Touch Install)
+/* Brand Guidelines v2 §1.6 (Isolated, secure architecture / Light-Touch Install)
    and §3.4 (mechanism vs. message — time-series models drive ranking;
    LLMs only generate the plain-language insight). */
 const steps = [
   {
     k: "01",
-    title: "Connect — Zero-Touch Install",
-    body: "An executive initiates setup. The only step for IT is issuing a Tableau access token. Navigator imports the metrics it needs into its own dedicated, isolated tenant — encrypted in transit and at rest.",
+    title: "Connect — Light-Touch Install",
+    body: "An executive initiates setup. The only step for IT is issuing a Tableau access token — one step and a thin activation assist, no heavy project. Navigator imports the metrics it needs into its own dedicated, isolated tenant, encrypted in transit and at rest.",
     icon: (
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
         <rect x="3" y="11" width="18" height="11" rx="2" />
