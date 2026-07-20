@@ -1,6 +1,15 @@
 import AnimateOnScroll from "@/components/Common/AnimateOnScroll";
+import { ReactNode } from "react";
 
-const personas = [
+type Persona = {
+  role: string;
+  icon: ReactNode;
+  headline: string;
+  body: string;
+  note?: string;
+};
+
+const personas: Persona[] = [
   {
     role: "For the Executive",
     icon: (
@@ -10,9 +19,10 @@ const personas = [
     ),
     headline: "See the state of the business in plain language.",
     body: "What&apos;s healthy, what&apos;s at risk, and what needs a decision today — before opening a single dashboard.",
+    note: "Even if you&apos;ve never lived in the dashboards, Navigator is a two-minute read that meets you where you are.",
   },
   {
-    role: "For the Operational Leader",
+    role: "For Business & Operational Leaders",
     icon: (
       <svg width="26" height="26" viewBox="0 0 32 32" fill="none">
         <path d="M4 6h24v4H4zm0 8h16v4H4zm0 8h20v4H4z" fill="currentColor"/>
@@ -37,6 +47,11 @@ const Testimonials = () => {
             <br />
             level of leadership.
           </h2>
+          <p className="mx-auto mt-4 max-w-[520px] text-base text-body-color dark:text-body-color-dark">
+            One application, tuned to each decision-maker — executives get the
+            headline; business and operational leaders get the specific lever to
+            pull.
+          </p>
         </AnimateOnScroll>
 
         <div className="mx-auto grid max-w-[820px] grid-cols-1 gap-6 md:grid-cols-2">
@@ -56,14 +71,21 @@ const Testimonials = () => {
                   className="text-sm leading-relaxed text-body-color dark:text-body-color-dark"
                   dangerouslySetInnerHTML={{ __html: p.body }}
                 />
+                {p.note && (
+                  <p
+                    className="mt-3 border-t border-stroke pt-3 text-sm italic leading-relaxed text-body-color dark:border-strokedark dark:text-body-color-dark"
+                    dangerouslySetInnerHTML={{ __html: p.note }}
+                  />
+                )}
               </div>
             </AnimateOnScroll>
           ))}
         </div>
 
-        {/* Secondary audience — the Tableau Application Owner as enabler,
-            never the buyer (Brand Guidelines v2 §1.5 / §6.2). Kept visually
-            subordinate to the two executive personas above. */}
+        {/* Secondary audience — the Tableau Application Owner as co-buyer and
+            gatekeeper (Brand Guidelines v3 §1.5 / §6.2). Framed as a complement,
+            never a replacement. Kept visually subordinate to the two executive
+            personas above. */}
         <AnimateOnScroll className="mx-auto mt-6 max-w-[820px]">
           <div className="flex items-start gap-4 rounded-xl border border-stroke bg-white/60 p-6 dark:border-strokedark dark:bg-gray-dark/50">
             <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-teal/10 text-teal">
@@ -80,8 +102,8 @@ const Testimonials = () => {
                 Navigator complements your Tableau environment — it never replaces
                 it. A light-touch install (one access token, a thin activation
                 assist) keeps IT effort minimal, with nothing to rebuild or
-                maintain. It reads your data read-only into an isolated, secure
-                tenant — turning the investment you already own into daily
+                maintain. It reads your data read-only into a secure, encrypted
+                environment — turning the investment you already own into daily
                 decisions for your leaders.
               </p>
             </div>

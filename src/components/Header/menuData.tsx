@@ -9,8 +9,8 @@ const menuData: Menu[] = [
   },
   {
     id: 2,
-    title: "Capabilities",
-    path: "/#capabilities",
+    title: "The Payoff",
+    path: "/#payoff",
     newTab: false,
   },
   {

@@ -19,7 +19,7 @@ const sections = [
   {
     heading: "2. The Services",
     body: [
-      "Navigator is a separate executive decision intelligence application that runs alongside your existing business intelligence (BI) environment. It imports the metrics and source data it needs into its own dedicated, isolated tenant and delivers a daily briefing to your authorized users — surfacing what matters today, why it matters, what to do about it, and predictive prioritization of risks heading your way.",
+      "Navigator is a separate executive decision intelligence application that runs alongside your existing business intelligence (BI) environment. It reads the metrics and source data it needs into its own secure, encrypted environment under enterprise-grade security and compliance, and delivers a daily briefing to your authorized users — surfacing what matters today, why it matters, what to do about it, and predictive prioritization of what's heading your way.",
       "Navigator does not replace your dashboards or BI tools. It connects to your source environment on a read-only basis and never modifies your source systems, reports, or workbooks.",
     ],
   },

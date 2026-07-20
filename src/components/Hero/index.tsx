@@ -69,28 +69,32 @@ const Hero = () => {
               {/* Eyebrow — the category */}
               <p className="hero-animate hero-delay-1 mb-5 inline-flex items-center gap-2 rounded-full border border-stroke bg-mist/60 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-navy dark:border-strokedark dark:bg-white/5 dark:text-body-color-dark">
                 <span className="h-1.5 w-1.5 rounded-full bg-teal" />
-                Executive Decision Intelligence
+                Executive Decision Intelligence · by ZCLAP
               </p>
 
-              {/* Headline — primary tagline */}
+              {/* Headline — primary tagline (Brand Guidelines §4.1) */}
               <h1 className="hero-animate hero-delay-2 mb-5 text-[3rem] font-bold leading-[1.05] tracking-tight text-black dark:text-white sm:text-[3.5rem]">
-                Simply decisive.
+                Straight to the point.
               </h1>
 
-              {/* Value proposition */}
+              {/* Subhead — the descriptor (Brand Guidelines §4.3) */}
               <p className="hero-animate hero-delay-3 mb-4 text-base leading-relaxed text-body-color dark:text-body-color-dark sm:text-lg">
-                Navigator reads your Tableau data every morning and delivers a
-                personalized executive briefing to every leader.{" "}
+                Every morning, Navigator finds the decisions buried in your
+                Tableau dashboards and gives each leader{" "}
                 <span className="font-semibold text-black dark:text-white">
-                  What matters today. Why it matters. What to do about it.
+                  what matters today, why it matters, and what to do about it.
                 </span>
               </p>
 
-              {/* Predictive + daily supporting line (no "about to turn" framing) */}
-              <p className="hero-animate hero-delay-3 mb-8 text-base leading-relaxed text-body-color dark:text-body-color-dark">
-                It surfaces what&apos;s most important today — what&apos;s already
-                off track, plus what predictive forecasting flags as heading for
-                trouble while there&apos;s still time to act. All signal, no noise.
+              {/* Support line (no "about to turn" framing, per §6.2) */}
+              <p className="hero-animate hero-delay-3 mb-4 text-base leading-relaxed text-body-color dark:text-body-color-dark">
+                Some are already off track; others are heading for trouble while
+                there&apos;s still time to act.
+              </p>
+
+              {/* Kicker — the promise line (Brand Guidelines §4.2) */}
+              <p className="hero-animate hero-delay-3 mb-8 text-sm font-semibold uppercase tracking-widest text-navy dark:text-teal">
+                Simply decisive.
               </p>
 
               {/* CTAs */}
@@ -114,7 +118,7 @@ const Hero = () => {
                 {[
                   "Runs alongside Tableau",
                   "Light-Touch install",
-                  "Isolated, encrypted tenant",
+                  "Enterprise-grade security",
                 ].map((t, i) => (
                   <span key={i} className="flex items-center gap-1.5">
                     <CheckMark />

@@ -17,12 +17,17 @@ const Footer = () => {
                     <circle cx="27" cy="14" r="6" fill="none" stroke="#3FB6A8" strokeWidth="2" />
                     <circle cx="27" cy="14" r="2.8" fill="#1E6FD9" />
                   </svg>
-                  <span className="text-2xl font-bold tracking-wide text-black dark:text-white">
-                    Navigator
+                  <span className="flex flex-col leading-none">
+                    <span className="text-2xl font-bold tracking-wide text-black dark:text-white">
+                      Navigator
+                    </span>
+                    <span className="mt-1 text-xs font-semibold uppercase tracking-widest text-body-color dark:text-body-color-dark">
+                      by ZCLAP
+                    </span>
                   </span>
                 </Link>
                 <p className="mb-8 text-base leading-relaxed text-body-color dark:text-body-color-dark">
-                  A separate executive decision intelligence application that runs alongside your BI — for organizations that move faster than their dashboards.
+                  A separate executive decision intelligence application that runs alongside your BI — for leaders who need to get to the point.
                 </p>
                 {/* LinkedIn */}
                 <div className="flex items-center gap-4">
@@ -54,8 +59,8 @@ const Footer = () => {
                     </Link>
                   </li>
                   <li>
-                    <Link href="/#capabilities" className="mb-4 inline-block text-base text-body-color duration-300 hover:text-primary dark:text-body-color-dark dark:hover:text-primary">
-                      Capabilities
+                    <Link href="/#payoff" className="mb-4 inline-block text-base text-body-color duration-300 hover:text-primary dark:text-body-color-dark dark:hover:text-primary">
+                      The Payoff
                     </Link>
                   </li>
                   <li>

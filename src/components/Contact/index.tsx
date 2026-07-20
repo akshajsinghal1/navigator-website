@@ -24,12 +24,12 @@ const Contact = () => {
             Get Started
           </p>
           <h2 className="mb-4 text-3xl font-bold tracking-tight text-white sm:text-4xl md:text-5xl">
-            Your executives deserve
+            Your Tableau data,
             <br />
-            better than dashboards.
+            straight to the point.
           </h2>
           <p className="mb-10 text-base text-white/75 sm:text-lg">
-            See what Navigator does with your own Tableau data — in 20 minutes.
+            See what Navigator surfaces from your own Tableau data — in 20 minutes.
           </p>
           <Link
             href="mailto:hello@navigator.com?subject=Navigator Demo Request"
@@ -38,7 +38,7 @@ const Contact = () => {
             Request a Demo
           </Link>
           <p className="mt-5 text-sm text-white/55">
-            No commitment required. Works with your existing Tableau environment.
+            No commitment. Works with your existing Tableau environment.
           </p>
         </AnimateOnScroll>
       </div>

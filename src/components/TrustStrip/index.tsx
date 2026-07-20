@@ -22,7 +22,7 @@ const TrustStrip = () => {
 
           {/* Label */}
           <p className="shrink-0 text-xs font-semibold uppercase tracking-widest text-body-color dark:text-body-color-dark">
-            Trusted by data-driven teams in
+            Built for leaders in
           </p>
 
           {/* Industry pills — replace with <Image> logos when available */}

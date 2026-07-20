@@ -5,7 +5,7 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Privacy Policy | Navigator",
   description:
-    "How Navigator handles data — a separate executive decision intelligence application that imports your Tableau data into a dedicated, isolated tenant, encrypted in transit and at rest.",
+    "How Navigator handles data — a separate executive decision intelligence application that reads your Tableau data into its own secure, encrypted environment under enterprise-grade security and compliance.",
 };
 
 const sections = [
@@ -30,9 +30,9 @@ const sections = [
     ],
   },
   {
-    heading: "3. How your data is stored and isolated",
+    heading: "3. How your data is stored and protected",
     body: [
-      "Navigator imports the data it needs into its own dedicated tenant. Each customer’s data is held in an isolated environment, fully segregated from every other customer — your data is never commingled with another organization’s.",
+      "Navigator is a cloud application. It reads the data it needs into its own secure, encrypted environment, protected by enterprise-grade security and compliance controls.",
       "All data is encrypted in transit and at rest. Access to production data is restricted to authorized personnel on a least-privilege basis, and Navigator inherits the access and permission model already configured in your source environment.",
     ],
   },
@@ -115,7 +115,7 @@ const PrivacyPolicyPage = () => {
     <>
       <Breadcrumb
         pageName="Privacy Policy"
-        description="How Navigator collects, uses, and protects data in Navigator — a separate executive decision intelligence application that imports your Tableau data into a dedicated, isolated tenant."
+        description="How Navigator collects, uses, and protects data in Navigator — a separate executive decision intelligence application that reads your Tableau data into its own secure, encrypted environment under enterprise-grade security and compliance."
       />
 
       <section className="pb-16 pt-8 md:pb-20 lg:pb-28">

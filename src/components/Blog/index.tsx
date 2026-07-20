@@ -8,7 +8,7 @@ const faqData = [
     },
     {
         question: "How long does setup take?",
-        answer: "Minutes, not months. Installation is initiated by an executive, and the only step required of IT is creating a Tableau access token. Navigator then connects, imports your metrics and data into its own environment, interprets them, and assembles each persona's daily briefing automatically — no IT project, no dashboards to build."
+        answer: "The configuration is minutes, not months. Installation is initiated by an executive, and the only step required of IT is creating a Tableau access token. Navigator then connects, imports your metrics and data into its own secure environment, interprets them, and assembles each persona's daily briefing automatically — no IT project, no dashboards to build. The main variable in timing is your own information-security review of a new data connection, which is a standard step we support directly."
     },
     {
         question: "Does it work with any workbook?",
@@ -20,15 +20,15 @@ const faqData = [
     },
     {
         question: "What makes this different from our BI tool's AI features?",
-        answer: "Most BI AI answers questions you type. Navigator works proactively: it reads your existing metrics, prioritizes what matters today — including what looks fine now but is heading for trouble — explains why each item matters, and recommends what to do, before you ask. And it's a separate executive application, not a feature added to the dashboards leaders already avoid."
+        answer: "Most BI AI answers questions you type. Navigator works proactively: it reads your existing metrics, prioritizes what matters today — including what looks fine now but is heading for trouble — explains why each item matters, and recommends what to do, before you ask. And it's a separate executive application, not another feature bolted onto the BI tool."
     },
     {
         question: "Who is it built for?",
-        answer: "Decision-makers — executives and operational leaders — at organizations that have invested in BI but whose leaders still can't quickly see what needs their attention. Wherever there's a gap between insight and action, Navigator is built to close it."
+        answer: "Decision-makers — C-suite executives and business leaders — at organizations that have invested in BI but whose leaders still can't quickly see what needs their attention. Wherever there's a gap between insight and action, Navigator is built to close it."
     },
     {
         question: "I own our Tableau environment — what does Navigator require from us?",
-        answer: "Very little. It's a light-touch install: one step for IT — issuing a Tableau access token — plus a thin activation assist. There's nothing to migrate, rebuild, or maintain. Navigator connects read-only, imports what it needs into its own isolated, encrypted tenant, and inherits the access model you already trust."
+        answer: "Not much on the build side. It's a light-touch install: one step for IT — issuing a Tableau access token — plus a thin activation assist. There's nothing to migrate, rebuild, or maintain. Navigator connects read-only, imports what it needs into its own secure, encrypted environment protected by enterprise-grade security and compliance, and inherits the access model you already trust. Plan for your standard information-security review of the data connection — a normal, expected step we support directly."
     },
     {
         question: "Does Navigator replace or change our Tableau setup?",
@@ -37,10 +37,10 @@ const faqData = [
 ];
 
 const securityPoints = [
-  "Isolated and tenant-segregated — Navigator imports the metrics and source data it needs into its own dedicated tenant, fully isolated from every other customer and encrypted in transit and at rest. Your data is never commingled.",
+  "Secure by design — Navigator reads the metrics and source data it needs into its own protected environment, encrypted in transit and at rest, under enterprise-grade security and compliance.",
   "Read-only at the source — Navigator authenticates with your existing Tableau access token and reads your data without ever modifying your source systems, reports, or workbooks.",
-  "Credential-secure — authentication uses your existing secure access tokens. Credentials are never exposed or stored in plain text.",
-  "Built on your existing governance — Navigator inherits the access and permission model you already trust.",
+  "Credential-secure — Authentication uses your existing secure access tokens; credentials are never exposed or stored in plain text.",
+  "Your governance, inherited — Navigator respects the access and permission model you already trust.",
 ];
 
 const Blog = () => {
@@ -57,7 +57,7 @@ const Blog = () => {
           <div className="mx-auto max-w-[760px]">
             <div className="text-center mb-10">
               <h2 className="mb-4 text-3xl font-bold text-black dark:text-white sm:text-4xl">
-                Your data stays yours.
+                Enterprise-grade security and compliance.
               </h2>
               <p className="text-base text-body-color dark:text-body-color-dark sm:text-lg">
                 Built for the enterprise from the ground up.

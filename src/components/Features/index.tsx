@@ -10,8 +10,8 @@ const problems = [
         <rect x="14" y="14" width="7" height="7" rx="1" />
       </svg>
     ),
-    headline: "14 dashboards. Zero direction.",
-    body: "Executives see everything and understand nothing actionable.",
+    headline: "Comprehensive by design.",
+    body: "Your BI teams cast a wide net so nothing is missed. That's exactly right — and it's a lot to scan, every morning.",
   },
   {
     icon: (
@@ -21,8 +21,8 @@ const problems = [
         <rect x="17" y="9" width="4" height="7" rx="1" />
       </svg>
     ),
-    headline: "No sense of priority.",
-    body: "Dashboards show every metric flat — they can't tell you which few matter today, whether because of where they stand now or because they're trending toward trouble.",
+    headline: "What matters moves.",
+    body: "The few things that need a decision today shift constantly — by where they stand now, or by where they're trending. A static dashboard can't rank that.",
   },
   {
     icon: (
@@ -32,8 +32,8 @@ const problems = [
         <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75" />
       </svg>
     ),
-    headline: "No clear owner. No clear action.",
-    body: "When a metric turns red, nobody knows who responds or how urgently.",
+    headline: "No owner, no action.",
+    body: "When a metric turns red, nobody knows who responds, or how urgently.",
   },
 ];
 
@@ -48,12 +48,12 @@ const Features = () => {
             The Problem
           </p>
           <h2 className="text-3xl font-bold tracking-tight text-black dark:text-white sm:text-4xl">
-            Leaders have dashboards.
-            <br />
-            They don&apos;t have direction.
+            You shouldn&apos;t have to choose.
           </h2>
-          <p className="mx-auto mt-4 max-w-[520px] text-base text-body-color dark:text-body-color-dark">
-            Each click of a dashboard gets you further from a decision.
+          <p className="mx-auto mt-4 max-w-[560px] text-base text-body-color dark:text-body-color-dark">
+            A dashboard can be concise or comprehensive. Concise risks missing
+            what matters; comprehensive buries it. And what matters changes day
+            to day — so no fixed view can keep up.
           </p>
         </AnimateOnScroll>
 
@@ -79,9 +79,9 @@ const Features = () => {
         {/* Bottom kicker */}
         <AnimateOnScroll className="mt-10 text-center">
           <p className="text-sm font-medium text-body-color dark:text-body-color-dark">
-            The bottleneck was never data.{" "}
+            The bottleneck was never your data or your dashboards.{" "}
             <span className="font-bold text-black dark:text-white">
-              It&apos;s knowing what matters most today.
+              It&apos;s surfacing the few decisions that matter today.
             </span>
           </p>
         </AnimateOnScroll>
