@@ -1,8 +1,7 @@
-"use client";
-
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import ScrollToTop from "@/components/ScrollToTop";
+import { Providers } from "./providers";
 import "../styles/index.css";
 
 /* Inter is loaded via the @import in styles/index.css and applied in the
@@ -37,6 +36,3 @@ export default function RootLayout({
     </html>
   );
 }
-
-import { Providers } from "./providers";
-
